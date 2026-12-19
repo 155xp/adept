@@ -1,0 +1,194 @@
+[
+  {
+    "task": "1. List all repo Python files",
+    "raw_o200k": 241,
+    "cops_o200k": 226,
+    "adept_o200k": 131,
+    "raw_cl100k": 245,
+    "adept_cl100k": 130,
+    "raw_ms": 4.0,
+    "cops_ms": 29.1,
+    "adept_ms": 36.7,
+    "acc": {
+      "raw": true,
+      "cops": true,
+      "adept": true
+    }
+  },
+  {
+    "task": "2. Codebase AST/outline map (billing)",
+    "raw_o200k": 2186,
+    "cops_o200k": 877,
+    "adept_o200k": 767,
+    "raw_cl100k": 2161,
+    "adept_cl100k": 768,
+    "raw_ms": 1.5,
+    "cops_ms": 19.4,
+    "adept_ms": 41.4,
+    "acc": {
+      "raw": true,
+      "cops": true,
+      "adept": true
+    }
+  },
+  {
+    "task": "3. Symbol def + all call sites",
+    "raw_o200k": 191,
+    "cops_o200k": 137,
+    "adept_o200k": 153,
+    "raw_cl100k": 194,
+    "adept_cl100k": 155,
+    "raw_ms": 4.8,
+    "cops_ms": 22.7,
+    "adept_ms": 39.7,
+    "acc": {
+      "raw": false,
+      "cops": true,
+      "adept": true
+    }
+  },
+  {
+    "task": "4. Grep across repo (path-grouped)",
+    "raw_o200k": 2134,
+    "cops_o200k": 235,
+    "adept_o200k": 127,
+    "raw_cl100k": 2034,
+    "adept_cl100k": 125,
+    "raw_ms": 5.4,
+    "cops_ms": 32.8,
+    "adept_ms": 40.7,
+    "acc": {
+      "raw": true,
+      "cops": false,
+      "adept": true
+    }
+  },
+  {
+    "task": "5. Multi-range file read (2 files)",
+    "raw_o200k": 180,
+    "cops_o200k": 171,
+    "adept_o200k": 202,
+    "raw_cl100k": 182,
+    "adept_cl100k": 205,
+    "raw_ms": 2.3,
+    "cops_ms": 22.1,
+    "adept_ms": 30.6,
+    "acc": {
+      "raw": true,
+      "cops": true,
+      "adept": true
+    }
+  },
+  {
+    "task": "6. Git status + diffstat + changed symbols + log",
+    "raw_o200k": 183,
+    "cops_o200k": 86,
+    "adept_o200k": 73,
+    "raw_cl100k": 185,
+    "adept_cl100k": 73,
+    "raw_ms": 8.2,
+    "cops_ms": 45.4,
+    "adept_ms": 49.7,
+    "acc": {
+      "raw": true,
+      "cops": true,
+      "adept": true
+    }
+  },
+  {
+    "task": "7. Compact Git diff",
+    "raw_o200k": 336,
+    "cops_o200k": 262,
+    "adept_o200k": 230,
+    "raw_cl100k": 340,
+    "adept_cl100k": 232,
+    "raw_ms": 3.4,
+    "cops_ms": 35.1,
+    "adept_ms": 37.3,
+    "acc": {
+      "raw": true,
+      "cops": true,
+      "adept": true
+    }
+  },
+  {
+    "task": "8. Noisy 1,500-line production log diagnosis",
+    "raw_o200k": 107427,
+    "cops_o200k": 2647,
+    "adept_o200k": 466,
+    "raw_cl100k": 107428,
+    "adept_cl100k": 468,
+    "raw_ms": 1.8,
+    "cops_ms": 25.6,
+    "adept_ms": 58.3,
+    "acc": {
+      "raw": true,
+      "cops": false,
+      "adept": true
+    }
+  },
+  {
+    "task": "9. Pytest with 12 identical failures + 20 passes",
+    "raw_o200k": 2694,
+    "cops_o200k": 262,
+    "adept_o200k": 120,
+    "raw_cl100k": 2629,
+    "adept_cl100k": 116,
+    "raw_ms": 163.0,
+    "cops_ms": 180.0,
+    "adept_ms": 193.0,
+    "acc": {
+      "raw": true,
+      "cops": true,
+      "adept": true
+    }
+  },
+  {
+    "task": "10. JSONL filter & projection (200 events)",
+    "raw_o200k": 215,
+    "cops_o200k": 110,
+    "adept_o200k": 112,
+    "raw_cl100k": 214,
+    "adept_cl100k": 112,
+    "raw_ms": 5.3,
+    "cops_ms": 21.7,
+    "adept_ms": 34.6,
+    "acc": {
+      "raw": true,
+      "cops": true,
+      "adept": true
+    }
+  },
+  {
+    "task": "11. Ruff lint diagnostics across repo",
+    "raw_o200k": 5530,
+    "cops_o200k": 67,
+    "adept_o200k": 340,
+    "raw_cl100k": 5492,
+    "adept_cl100k": 339,
+    "raw_ms": 8.4,
+    "cops_ms": 34.6,
+    "adept_ms": 41.4,
+    "acc": {
+      "raw": true,
+      "cops": false,
+      "adept": true
+    }
+  },
+  {
+    "task": "12. SQLite schema + failing jobs query",
+    "raw_o200k": 74,
+    "cops_o200k": null,
+    "adept_o200k": 91,
+    "raw_cl100k": 118,
+    "adept_cl100k": 91,
+    "raw_ms": 10.9,
+    "cops_ms": null,
+    "adept_ms": 34.8,
+    "acc": {
+      "raw": true,
+      "cops": null,
+      "adept": true
+    }
+  }
+]

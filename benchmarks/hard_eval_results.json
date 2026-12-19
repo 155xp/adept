@@ -1,0 +1,90 @@
+[
+  {
+    "model": "Opus 5.5",
+    "arm": "Raw Shell",
+    "calls": 5,
+    "fails": 0,
+    "tool_tok": 2299,
+    "cum_ctx_tok": 10724,
+    "seconds": 16.8,
+    "ans_ok": true,
+    "checks_ok": true
+  },
+  {
+    "model": "Opus 5.5",
+    "arm": "cops",
+    "calls": 5,
+    "fails": 0,
+    "tool_tok": 2881,
+    "cum_ctx_tok": 14298,
+    "seconds": 15.4,
+    "ans_ok": true,
+    "checks_ok": true
+  },
+  {
+    "model": "Opus 5.5",
+    "arm": "adept v3",
+    "calls": 5,
+    "fails": 1,
+    "tool_tok": 2844,
+    "cum_ctx_tok": 18462,
+    "seconds": 15.0,
+    "ans_ok": true,
+    "checks_ok": true
+  },
+  {
+    "model": "Opus 5.5",
+    "arm": "adept v4",
+    "calls": 4,
+    "fails": 1,
+    "tool_tok": 2372,
+    "cum_ctx_tok": 10812,
+    "seconds": 14.6,
+    "ans_ok": true,
+    "checks_ok": true
+  },
+  {
+    "model": "GPT-6.2 Sol",
+    "arm": "Raw Shell",
+    "calls": 4,
+    "fails": 0,
+    "tool_tok": 2838,
+    "cum_ctx_tok": 11473,
+    "seconds": 30.2,
+    "ans_ok": true,
+    "checks_ok": true
+  },
+  {
+    "model": "GPT-6.2 Sol",
+    "arm": "cops",
+    "calls": 6,
+    "fails": 2,
+    "tool_tok": 2828,
+    "cum_ctx_tok": 18080,
+    "seconds": 29.2,
+    "ans_ok": true,
+    "checks_ok": true
+  },
+  {
+    "model": "GPT-6.2 Sol",
+    "arm": "adept v3",
+    "calls": 6,
+    "fails": 4,
+    "tool_tok": 3304,
+    "cum_ctx_tok": 20981,
+    "seconds": 37.5,
+    "ans_ok": true,
+    "checks_ok": true
+  },
+  {
+    "model": "GPT-6.2 Sol",
+    "arm": "adept v4",
+    "calls": 4,
+    "fails": 2,
+    "tool_tok": 2627,
+    "cum_ctx_tok": 12721,
+    "seconds": 23.9,
+    "ans_ok": true,
+    "checks_ok": true
+  }
+]

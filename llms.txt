@@ -1,0 +1,5 @@
+# adept (`ad`) — compact shell CLI (`[@id]`=full cache -> `ad peek @id`)
+- Code (use over `cat` on big files): `ad sym A,B [PATH]` (defs+constants+callers), `ad map [PATH]`, `ad routes`, `ad read FILE:1-40,-10`, `ad grep PAT [PATH]`, `ad trace FILE|SYM`
+- Edit: `ad edit FILE -o OLD -n NEW` (repeatable `-o/-n`), `ad replace OLD NEW [PATH] -w`
+- Git/Log/Data: `ad hist PAT [PATH]`, `ad status -S`, `ad diff [-S|-L]`, `ad log FILE [--tb|--errors]`, `ad data <shape|rows|tally|stats> FILE [-w k=v]`, `ad sql DB [SQL]`
+- Run: `ad check` (git+lint+test), `ad test`, `ad lint [--fix]`, `ad batch "C1" :: "C2"`, `ad <any cmd>`

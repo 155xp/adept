@@ -1,0 +1,95 @@
+{
+  "repo": "pallets/click",
+  "tasks": [
+    {
+      "task": "1. Repo briefing (git + files + core map)",
+      "raw_tok": 658,
+      "cops_tok": null,
+      "adept_tok": 1135,
+      "ms": 74,
+      "adept_rc": 0
+    },
+    {
+      "task": "2. AST outline of src/click/core.py (~3,600L)",
+      "raw_tok": 36346,
+      "cops_tok": 1454,
+      "adept_tok": 1720,
+      "ms": 44,
+      "adept_rc": 0
+    },
+    {
+      "task": "3. Symbol def + callers: Command.parse_args",
+      "raw_tok": 131,
+      "cops_tok": 12,
+      "adept_tok": 117,
+      "ms": 80,
+      "adept_rc": 0
+    },
+    {
+      "task": "4. Grep 'UNSET' across src/click",
+      "raw_tok": 1492,
+      "cops_tok": 339,
+      "adept_tok": 987,
+      "ms": 46,
+      "adept_rc": 0
+    },
+    {
+      "task": "5. Git history for 'BaseCommand' (-n 5)",
+      "raw_tok": 76254,
+      "cops_tok": 75,
+      "adept_tok": 449,
+      "ms": 76,
+      "adept_rc": 0
+    },
+    {
+      "task": "6. Trace imports/importers of decorators.py",
+      "raw_tok": 426,
+      "cops_tok": null,
+      "adept_tok": 99,
+      "ms": 50,
+      "adept_rc": 0
+    },
+    {
+      "task": "7. Project deps & metadata (pyproject.toml)",
+      "raw_tok": 1552,
+      "cops_tok": null,
+      "adept_tok": 17,
+      "ms": 31,
+      "adept_rc": 0
+    },
+    {
+      "task": "8. Full Click test suite (600+ real tests)",
+      "raw_tok": 75262,
+      "cops_tok": 25,
+      "adept_tok": 36,
+      "ms": 2508,
+      "adept_rc": 0
+    },
+    {
+      "task": "9. Pytest collection error (test_deprecations)",
+      "raw_tok": 559,
+      "cops_tok": 52,
+      "adept_tok": 59,
+      "ms": 205,
+      "adept_rc": 2
+    },
+    {
+      "task": "10. Git commit diff (4b302e6, 540L real PR)",
+      "raw_tok": 2942,
+      "cops_tok": 75,
+      "adept_tok": 1498,
+      "ms": 30,
+      "adept_rc": 0
+    },
+    {
+      "task": "11. Ruff lint check across src/",
+      "raw_tok": 4,
+      "cops_tok": 91,
+      "adept_tok": 8,
+      "ms": 48,
+      "adept_rc": 0
+    }
+  ],
+  "total_raw": 195626,
+  "total_adept": 6125
+}
