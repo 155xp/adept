@@ -1,5 +1,3 @@
-<img src="assets/icon.svg" width="56" height="56" alt="adept">
-
 # adept (`ad`)
 
 A fast, zero-dependency Python CLI that cuts shell output tokens for coding agents without losing accuracy.
